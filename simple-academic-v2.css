@@ -41,7 +41,7 @@
   --gutter: 80px;                    /* side margin; section numbers hang in it */
   --hang-gap: 0.75em;                /* between a hung number and its heading */
   --block-gap: 1em;                  /* above and below lists, code, tables, quotes */
-  --print-size: 10.5pt;              /* body size in PDF export and print; editor stays at --base-size */
+  --print-size: 9pt;                 /* body size in PDF export and print; editor stays at --base-size */
   --print-width: 150mm;              /* text block width in PDF export and print */
   --pdf-margin-top: 25mm;            /* space above the text on every PDF page */
   --pdf-margin-bottom: 25mm;         /* space below the text on every PDF page */
